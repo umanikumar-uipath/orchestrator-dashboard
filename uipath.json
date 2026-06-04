@@ -1,0 +1,4 @@
+{
+  "scope": "OR.Execution.Read OR.Jobs.Read OR.Queues.Read OR.Folders.Read offline_access",
+  "clientId": "8cdd4fb9-1552-44c3-8cec-3b915a929761"
+}
